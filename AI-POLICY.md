@@ -108,8 +108,9 @@ The Model Lab's AI tutor reads the open answers you send it.
 - **What the Lab keeps.** Your typed answers and the tutor's feedback, under
   that code, so you can come back to them. Everything is deleted when the
   course ends, before the next year's course.
-- **Images you upload are never saved by the Lab.** They are sent to the tutor
-  and dropped as soon as it has answered.
+- **Images and documents you upload are never saved by the Lab.** They are sent
+  to the tutor and dropped as soon as it has answered. Of a whole exam answer
+  handed in as a document, the Lab keeps only the text you confirm.
 - **What passes through Anthropic.** The tutor is Claude, run by Anthropic.
   Every answer you send to it, typed or uploaded, passes through Anthropic's
   API. Anthropic does not use it to train its models, and deletes it within 30
