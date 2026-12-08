@@ -33,12 +33,19 @@ summaries of them, and they assume you have read the note sections they build on
 
 ## 01. Introduction
 
-**Background**
+**Supplementary**
 
 - **Berg (2026).** “A Simple Model of Abatement Costs.”  
   [Link](https://github.com/ChampionApe/EnergyEconomics/blob/main/notes/abatement-costs.pdf)
   
   *Small motivating setup used in introduction lecture slides.*
+- **Mulder (2023).** “Regulation of Energy Markets: Economic Mechanisms and Policy Evaluation.” Springer. Read sections 1.1-1.3 and section 2.  
+  [DOI](https://doi.org/10.1007/978-3-031-16571-9)
+  
+  *The energy sector and the economics of energy markets, as background for the course.*
+
+**Background**
+
 - **Berg (2026).** “Generation Technologies.”  
   [Link](https://github.com/ChampionApe/EnergyEconomics/blob/main/notes/technologies.pdf)
   
@@ -54,12 +61,19 @@ summaries of them, and they assume you have read the note sections they build on
   
   *The reading for the guest lecture.*
 
+**Supplementary**
+
+- **Cretì and Fontini (2019).** “Economics of Electricity: Markets, Competition and Rules.” Cambridge University Press. Read sections 3 and 4.  
+  [DOI](https://doi.org/10.1017/9781316884614)
+  
+  *A second textbook treatment of electricity markets and their design.*
+
 
 ## 03. Dispatch and variable generation
 
 **Required**
 
-- **Berg (2026).** “Energy System Models.” Read sections 2 and 3, and appendix A if the duality argument is new to you.  
+- **Berg (2026).** “Energy System Models.” Read sections 1-3 and appendix A.  
   [Link](https://github.com/ChampionApe/EnergyEconomics/blob/main/notes/energy-system-models.pdf)
   
   *The dispatch model, the price as a shadow value, a carbon tax and a cap; then the model repeated over a year of Danish wind and solar, and what that does to prices and to the value of each technology.*
@@ -116,10 +130,10 @@ summaries of them, and they assume you have read the note sections they build on
 
 **Required**
 
-- **Berg (2026).** “Energy System Models.” Read sections 5 and 6; 6.1 and 6.2 are background on grids and can be skimmed.  
+- **Berg (2026).** “Energy System Models.” Read sections 5 and 6.  
   [Link](https://github.com/ChampionApe/EnergyEconomics/blob/main/notes/energy-system-models.pdf)
   
-  *A heat market and a heat pump coupled to the power market, then bidding zones, corridors with losses, congestion rent, and who wins and loses from a cable.*
+  *A heat market and a heat pump coupled to the power market, then bidding zones, corridors with losses, congestion rent, and who wins and loses from a cable. Sections 6.1 and 6.2 are background on grids and can be skimmed.*
 - **Ruhnau, Hirth and Praktiknjo (2020).** “Heating with Wind: Economics of Heat Pumps and Variable Renewables.” *Energy Economics* 92, 104967.  
   [DOI](https://doi.org/10.1016/j.eneco.2020.104967) · [Open version](https://www.econstor.eu/handle/10419/219314)
   
@@ -173,7 +187,7 @@ summaries of them, and they assume you have read the note sections they build on
 
 **Required**
 
-- **Berg (2026).** “Energy System Models.” Read sections 8 and 9, and appendix D.  
+- **Berg (2026).** “Energy System Models.” Read sections 8 and 9.  
   [Link](https://github.com/ChampionApe/EnergyEconomics/blob/main/notes/energy-system-models.pdf)
   
   *The model at continental scale under a carbon budget, the division of labour between storage technologies, hydrogen; then what changes with the weather year, the cost catalogue and foresight, and what the model cannot say.*
@@ -264,13 +278,13 @@ summaries of them, and they assume you have read the note sections they build on
   [DOI](https://doi.org/10.1257/jep.26.1.3)
   
   *Is there money left on the table in energy efficiency? A model of the investment decision separates an investment inefficiency from an unpriced externality, and the paper asks what the evidence says about each.*
-
-**Supplementary**
-
 - **Fowlie, Greenstone and Wolfram (2018).** “Do Energy Efficiency Investments Deliver? Evidence from the Weatherization Assistance Program.” *Quarterly Journal of Economics* 133(3), 1597–1644.  
   [DOI](https://doi.org/10.1093/qje/qjy005) · [Open version](https://www.nber.org/papers/w21331)
   
   *A randomised evaluation of the largest US weatherisation programme: realised savings fall far short of the engineering projections, and the investments do not pay back.*
+
+**Supplementary**
+
 - **Gillingham, Keyes and Palmer (2018).** “Advances in Evaluating Energy Efficiency Policies and Programs.” *Annual Review of Resource Economics* 10, 511–532.  
   [DOI](https://doi.org/10.1146/annurev-resource-100517-023028)
   
@@ -281,11 +295,25 @@ summaries of them, and they assume you have read the note sections they build on
   *The rebound effect: why a more efficient appliance saves less energy than the engineering arithmetic says, how large the effect is, and why backfire is rare.*
 
 
-## 11. Energy policies for the green transition
+## 12. Energy and geopolitics
 
 **Required**
 
-- **Mulder (2023).** “Regulation of Energy Markets: Economic Mechanisms and Policy Evaluation.” Springer. Read section 8 (skim).  
+- **Cardoso, Salant and Daubanes (2025).** “The Dynamics of Evasion: The Price Cap on Russian Oil Exports and the Amassing of the Shadow Fleet.” CEEPR Working Paper 2025-05. Read the authors' revised manuscript, on Absalon.  
+  [Open version](https://ceepr.mit.edu/wp-content/uploads/2025/03/MIT-CEEPR-WP-2025-05.pdf)
+  
+  *The G7 price cap on Russian oil when Russia can invest in a shadow fleet: why a tighter cap is not necessarily a better one.*
+- **Spiro, Wachtmeister and Gars (2025).** “Assessing the Impacts of Oil Sanctions on Russia.” *Energy Policy* 206, 114739.  
+  [DOI](https://doi.org/10.1016/j.enpol.2025.114739)
+  
+  *What the EU embargo and the price cap actually did to Russian oil revenue, from prices, discounts and trade data: the evidence to set against Cardoso et al.'s model.*
+
+
+## 13. Energy policies for the green transition
+
+**Required**
+
+- **Mulder (2023).** “Regulation of Energy Markets: Economic Mechanisms and Policy Evaluation.” Springer. Read chapter 8.  
   [DOI](https://doi.org/10.1007/978-3-031-16571-9)
   
   *Background on energy and climate policy instruments.*
@@ -306,20 +334,6 @@ summaries of them, and they assume you have read the note sections they build on
   *Survey evidence from twenty countries on what makes people support a climate policy: their own cost, its perceived effectiveness and its fairness.*
 
 
-## 12. Energy and geopolitics
-
-**Required**
-
-- **Cardoso, Salant and Daubanes (2025).** “The Dynamics of Evasion: The Price Cap on Russian Oil Exports and the Amassing of the Shadow Fleet.” CEEPR Working Paper 2025-05.  
-  [Open version](https://ceepr.mit.edu/wp-content/uploads/2025/03/MIT-CEEPR-WP-2025-05.pdf)
-  
-  *The G7 price cap on Russian oil when Russia can invest in a shadow fleet: why a tighter cap is not necessarily a better one.*
-- **Spiro, Wachtmeister and Gars (2025).** “Assessing the Impacts of Oil Sanctions on Russia.” *Energy Policy* 206, 114739.  
-  [DOI](https://doi.org/10.1016/j.enpol.2025.114739)
-  
-  *What the EU embargo and the price cap actually did to Russian oil revenue, from prices, discounts and trade data: the evidence to set against Cardoso et al.'s model.*
-
-
 ## Everything, alphabetically
 
 For revision.
@@ -337,6 +351,7 @@ For revision.
 - **Butters, Dorsey and Gowrisankaran (2025).** “Soaking up the Sun: Battery Investment, Renewable Energy, and Market Equilibrium.” *Econometrica* 93(3), 891–927.
 - **Cardoso, Salant and Daubanes (2025).** “The Dynamics of Evasion: The Price Cap on Russian Oil Exports and the Amassing of the Shadow Fleet.” CEEPR Working Paper 2025-05.
 - **Chyong, Pollitt and Reiner (2024).** “Modelling Flexibility Requirements in Deep Decarbonisation Scenarios: The Role of Conventional Flexibility and Sector Coupling Options in the European 2050 Energy System.” *Energy Strategy Reviews* 52, 101322.
+- **Cretì and Fontini (2019).** “Economics of Electricity: Markets, Competition and Rules.” Cambridge University Press.
 - **Dechezleprêtre et al. (2025).** “Fighting Climate Change: International Attitudes toward Climate Policies.” *American Economic Review* 115(4), 1258–1300.
 - **Dechezleprêtre, Nachtigall and Venmans (2023).** “The Joint Impact of the European Union Emissions Trading System on Carbon Emissions and Economic Performance.” *Journal of Environmental Economics and Management* 118, 102758.
 - **Fabra and Reguant (2024).** “The Energy Transition: A Balancing Act.” *Resource and Energy Economics* 76, 101408.

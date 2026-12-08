@@ -11,8 +11,9 @@ argument-hint: "[topic, or leave blank]"
 
 # Exam prep
 
-The exam is written, at the department, on paper, with **no internet, no AI and
-no notes**. Everything in this skill follows from that.
+The exam is sat at the department, with **no internet, no AI and no notes**.
+Answers are submitted on a computer, but the maths is worked by hand, so drill
+it on paper. Everything in this skill follows from that.
 
 This is the most valuable thing you do in this course. Coaching an exercise
 helps a student finish an exercise; drilling them cold is the only activity that
