@@ -14,7 +14,7 @@ Economics, University of Copenhagen.
 | [`slides/`](slides/) | Lecture slides, added as the term goes. The `-notes` version of each has my notes on the page after every slide |
 | [`worksheets/`](worksheets/) | The worksheet for each workshop lecture, published before class, numbered by lecture. Print it and bring it. A notebook of the same number, where there is one, is optional: it reproduces the worksheet's evidence and adds questions to explore |
 | [`EXAM.pdf`](EXAM.pdf) | The exam: format, curriculum and what the questions look like |
-| [`exams/`](exams/) | Mock exams in the format of the written exam, each with its solutions. The box on the front page says where each one comes from |
+| [`exams/`](exams/) | Mock exams in the format of the written exam, each with its solutions. They were written by an AI model from written instructions and reviewed by the teacher |
 
 ### Lecture notes, and the code behind them
 
